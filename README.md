@@ -18,6 +18,7 @@
 ## Wikis
 * [HackTricks](https://book.hacktricks.xyz/) — Essential pentesting wiki.
 * [Wireshark Wiki](https://wiki.wireshark.org/) — Comprehensive documentation and guides.
+* [BugBounty Wiki](https://bugbounty.wiki/) - Disclosed bug bounty reports, explained.
 
 ## Content Creators
 * [NetworkChuck](https://www.youtube.com/@NetworkChuck) - High-energy tutorials covering networking, Linux, cloud, and cybersecurity basics.
